@@ -1,0 +1,3109 @@
+<!--
+==========================================================================
+  Engineered by Studio Mogli — https://studiomogli.com
+  Project: Transfer Tulum — 24/7 Fair-Rate Private Transfers
+==========================================================================
+-->
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Studio Mogli" />
+  <meta name="generator" content="Studio Mogli" />
+  <meta name="theme-color" content="#0E1211" />
+
+  <title>Transfer Tulum | 24/7 Fair-Rate Private Transfers &amp; Airport Pickups</title>
+  <meta name="description" content="24/7 private transfers in Tulum with fair pre-agreed rates. TQO &amp; CUN airport pickups, Playa del Carmen round-trips, beach clubs &amp; late-night events. Clean A/C vans. 4.9★ Google. Cotiza por WhatsApp." />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Transfer Tulum | 24/7 Fair-Rate Private Transfers" />
+  <meta property="og:description" content="Fair pre-agreed rates. Clean A/C vans. TQO &amp; CUN airports, Playa del Carmen day trips, late-night events. 4.9★ Google. Direct WhatsApp." />
+  <meta property="og:image" content="hero.jpg" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:locale:alternate" content="es_MX" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Transfer Tulum · 24/7 Fair-Rate Private Transfers" />
+  <meta name="twitter:description" content="No tourist overcharging. Fair pre-agreed rates. TQO &amp; CUN airports, Playa del Carmen, Tulum events." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ============================================================
+       RESET & TOKENS
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: #F3ECE1;
+      background: #0E1211;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    img { display: block; max-width: 100%; }
+    button { font-family: inherit; cursor: pointer; }
+    a { color: inherit; text-decoration: none; }
+    :focus-visible { outline: 2px solid #D4A359; outline-offset: 2px; }
+
+    :root {
+      --cenote: #0E1211;
+      --limestone: #171D1B;
+      --limestone-soft: #1C2321;
+      --border: #2A3330;
+      --border-soft: #232B28;
+      --text: #F3ECE1;
+      --text-mute: #A6B0AC;
+      --text-dim: rgba(243, 236, 225, 0.55);
+      --brass: #D4A359;
+      --brass-deep: #B58945;
+      --brass-soft: rgba(212, 163, 89, 0.12);
+      --brass-glow: rgba(212, 163, 89, 0.35);
+      --wa: #16A34A;
+      --wa-hover: #128A3E;
+      --wa-glow: rgba(22, 163, 74, 0.4);
+      --radius: 14px;
+      --radius-sm: 10px;
+      --shadow-card: 0 16px 40px -20px rgba(0, 0, 0, 0.65);
+      --shadow-hero: 0 40px 90px -30px rgba(0, 0, 0, 0.85);
+      --shadow-sheet: 0 40px 90px -20px rgba(0, 0, 0, 0.75);
+      --max: 1140px;
+    }
+
+    /* ============================================================
+       TYPOGRAPHY
+       ============================================================ */
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; letter-spacing: 0.02em; }
+    .italic-accent {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      letter-spacing: -0.005em;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin: 0;
+    }
+
+    .h-section {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.1;
+      font-size: clamp(26px, 4.4vw, 42px);
+      margin: 10px 0 0;
+      color: var(--text);
+    }
+    .h-section .accent {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--brass);
+      letter-spacing: -0.008em;
+    }
+    .lead {
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--text-mute);
+      margin: 14px 0 0;
+      max-width: 640px;
+    }
+
+    /* ============================================================
+       LAYOUT
+       ============================================================ */
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    @media (min-width: 640px) { .container { padding: 0 28px; } }
+    .section-pad { padding: 64px 0; }
+    @media (min-width: 768px) { .section-pad { padding: 92px 0; } }
+
+    /* ============================================================
+       HEADER
+       ============================================================ */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(14, 18, 17, 0.86);
+      border-bottom: 1px solid var(--border);
+      -webkit-backdrop-filter: blur(14px) saturate(1.4);
+      backdrop-filter: blur(14px) saturate(1.4);
+    }
+    .header-inner {
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 16px;
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    @media (min-width: 640px) { .header-inner { padding: 0 28px; height: 76px; } }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      min-width: 0;
+      flex-shrink: 0;
+    }
+    .wm-main {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.11em;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    @media (min-width: 640px) { .wm-main { font-size: 16px; } }
+    .wm-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--brass);
+      flex-shrink: 0;
+    }
+
+    .live-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--brass);
+      background: var(--brass-soft);
+      border: 1px solid rgba(212, 163, 89, 0.28);
+      padding: 5px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .live-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--brass);
+      flex-shrink: 0;
+      box-shadow: 0 0 8px var(--brass-glow);
+    }
+    @media (max-width: 640px) { .live-pill { display: none; } }
+
+    .nav-desktop {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      margin-left: auto;
+      margin-right: 20px;
+    }
+    @media (min-width: 1024px) { .nav-desktop { display: flex; } }
+    .nav-desktop a {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-mute);
+      transition: color 0.2s;
+    }
+    .nav-desktop a:hover { color: var(--brass); }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 2px;
+    }
+    .lang-btn {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      padding: 5px 8px;
+      border: 0;
+      border-radius: 999px;
+      background: transparent;
+      color: var(--text-mute);
+      transition: all 0.18s;
+    }
+    @media (min-width: 640px) { .lang-btn { padding: 5px 9px; font-size: 10.5px; } }
+    .lang-btn.is-active {
+      background: var(--brass);
+      color: var(--cenote);
+      font-weight: 600;
+    }
+
+    .btn-wa-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--wa);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 12px;
+      border-radius: 999px;
+      transition: background 0.2s, transform 0.15s;
+      white-space: nowrap;
+      box-shadow: 0 6px 16px -8px var(--wa-glow);
+    }
+    .btn-wa-header:hover { background: var(--wa-hover); }
+    .btn-wa-header:active { transform: scale(0.97); }
+    .btn-wa-header svg { width: 14px; height: 14px; flex-shrink: 0; }
+    .btn-wa-header span { display: none; }
+    @media (min-width: 600px) { .btn-wa-header span { display: inline; } }
+
+    /* ============================================================
+       HERO
+       ============================================================ */
+    .hero {
+      position: relative;
+      background: var(--cenote);
+      overflow: hidden;
+      padding: 36px 0 64px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    @media (min-width: 768px) { .hero { padding: 60px 0 84px; } }
+    @media (min-width: 1024px) { .hero { padding: 76px 0 100px; } }
+
+    .hero-media {
+      position: absolute;
+      inset: -12px;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+      pointer-events: none;
+      -webkit-user-drag: none;
+      opacity: 0.65;
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(14, 18, 17, 0.85) 0%, rgba(14, 18, 17, 0.72) 45%, rgba(14, 18, 17, 0.96) 100%),
+        radial-gradient(ellipse at 80% 15%, rgba(212, 163, 89, 0.14), transparent 60%),
+        radial-gradient(ellipse at 15% 85%, rgba(42, 51, 48, 0.55), transparent 65%);
+    }
+    .hero-grain {
+      position: absolute;
+      inset: 0;
+      opacity: 0.35;
+      background-image: radial-gradient(rgba(255,255,255,0.045) 1px, transparent 1px);
+      background-size: 3px 3px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 34px;
+      align-items: start;
+    }
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: 1.15fr 1fr; gap: 44px; align-items: center; }
+    }
+
+    .authority-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(212, 163, 89, 0.42);
+      color: var(--text);
+      font-family: 'Manrope', sans-serif;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 8px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+      transition: all 0.2s;
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+    }
+    .authority-pill:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: var(--brass);
+    }
+    .authority-pill .stars {
+      color: var(--brass);
+      font-size: 12px;
+      letter-spacing: -0.5px;
+    }
+    .authority-pill .sep { color: rgba(243, 236, 225, 0.3); }
+
+    .hero-h1 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: clamp(28px, 6vw, 52px);
+      line-height: 1.05;
+      letter-spacing: -0.028em;
+      color: var(--text);
+      margin: 0 0 16px;
+    }
+    .hero-h1 .accent {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-weight: 600;
+      color: var(--brass);
+      letter-spacing: -0.008em;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--text-mute);
+      max-width: 540px;
+      margin: 0 0 18px;
+    }
+    @media (min-width: 640px) { .hero-sub { font-size: 16.5px; } }
+    .hero-sub strong { color: var(--text); font-weight: 600; }
+    .hero-sub em { color: var(--brass); font-style: normal; font-weight: 600; }
+
+    /* Fair-rate callout strip */
+    .fair-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 16px;
+      padding: 10px 14px;
+      background: linear-gradient(135deg, rgba(212, 163, 89, 0.09) 0%, rgba(212, 163, 89, 0.03) 100%);
+      border: 1px solid rgba(212, 163, 89, 0.32);
+      border-radius: 10px;
+      margin-bottom: 18px;
+      max-width: 540px;
+    }
+    .fair-strip-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .fair-strip-item::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--brass);
+      flex-shrink: 0;
+    }
+
+    .hero-perks {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 22px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-mute);
+    }
+    .hero-perk {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .hero-perk::before {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--brass);
+      flex-shrink: 0;
+    }
+
+    /* Hero right column: framing van card + booking */
+    .hero-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .van-frame {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--limestone);
+      aspect-ratio: 16 / 10;
+      -webkit-touch-callout: none;
+      user-select: none;
+      box-shadow: var(--shadow-card);
+    }
+    .van-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .van-frame::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 45%, rgba(14, 18, 17, 0.85) 100%);
+      pointer-events: none;
+    }
+    .van-caption {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 14px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .van-caption .van-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--brass);
+      text-transform: uppercase;
+    }
+    .van-caption .van-title {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 2px 0 0;
+    }
+    .van-caption .van-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--cenote);
+      background: var(--brass);
+      padding: 3px 7px;
+      border-radius: 4px;
+    }
+
+    /* ============================================================
+       BOOKING CARD
+       ============================================================ */
+    .booking-card {
+      position: relative;
+      background: var(--limestone);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-hero);
+      overflow: hidden;
+    }
+    .booking-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: rgba(0, 0, 0, 0.35);
+      padding: 9px 18px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--brass);
+      border-bottom: 1px solid var(--border);
+    }
+    .booking-top .board {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .booking-top .arrow { color: rgba(212, 163, 89, 0.55); }
+    .booking-top .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .booking-top .status .dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #22C55E;
+      box-shadow: 0 0 8px rgba(34, 197, 94, 0.55);
+    }
+
+    .booking-inner { padding: 20px; }
+    @media (min-width: 640px) { .booking-inner { padding: 24px; } }
+
+    .booking-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .booking-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--text);
+      margin: 3px 0 0;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .booking-seal {
+      flex-shrink: 0;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--brass);
+      color: var(--cenote);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transform: rotate(-5deg);
+      border: 2px solid var(--limestone);
+      box-shadow: 0 4px 14px -4px var(--brass-glow);
+      line-height: 1;
+    }
+    .booking-seal small {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 6.5px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      opacity: 0.85;
+    }
+    .booking-seal strong {
+      font-family: 'Manrope', sans-serif;
+      font-size: 14px;
+      font-weight: 800;
+      margin-top: 2px;
+    }
+
+    .mode-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5px;
+      background: rgba(0, 0, 0, 0.3);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 4px;
+      margin-bottom: 16px;
+    }
+    .mode-tab {
+      font-family: 'Manrope', sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 1.3;
+      padding: 9px 8px;
+      border: 0;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--text-mute);
+      transition: all 0.2s;
+      text-align: center;
+    }
+    @media (min-width: 420px) { .mode-tab { font-size: 12px; } }
+    .mode-tab.is-active {
+      background: var(--brass);
+      color: var(--cenote);
+      box-shadow: 0 4px 12px -4px var(--brass-glow);
+    }
+
+    .field { margin-bottom: 12px; }
+    .field-label {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-mute);
+      margin-bottom: 6px;
+    }
+    .trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 13px;
+      text-align: left;
+      transition: all 0.18s;
+      color: var(--text);
+    }
+    .trigger:hover {
+      background: rgba(0, 0, 0, 0.5);
+      border-color: var(--brass);
+    }
+    .trigger:active { transform: scale(0.995); }
+    .trigger-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--cenote);
+      background: var(--brass);
+      padding: 3px 6px;
+      border-radius: 4px;
+      line-height: 1;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .trigger-icon {
+      font-size: 14px;
+      flex-shrink: 0;
+      width: 18px;
+      text-align: center;
+    }
+    .trigger-text {
+      flex: 1;
+      min-width: 0;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .trigger-text.is-placeholder { color: var(--text-dim); }
+    .chev {
+      width: 14px;
+      height: 14px;
+      color: var(--brass);
+      flex-shrink: 0;
+      transition: transform 0.2s;
+    }
+
+    .flight-input {
+      width: 100%;
+      background: rgba(0, 0, 0, 0.32);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 13px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--text);
+      text-transform: uppercase;
+      transition: all 0.18s;
+    }
+    .flight-input:focus {
+      outline: none;
+      background: rgba(0, 0, 0, 0.5);
+      border-color: var(--brass);
+      box-shadow: 0 0 0 3px rgba(212, 163, 89, 0.15);
+    }
+    .flight-input::placeholder {
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      text-transform: none;
+      color: var(--text-dim);
+    }
+    .field-flight { display: none; }
+    .field-flight.is-visible { display: block; }
+
+    .btn-wa {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      background: var(--wa);
+      color: #fff;
+      font-family: 'Manrope', sans-serif;
+      font-size: 14.5px;
+      font-weight: 700;
+      padding: 14px 18px;
+      border-radius: 11px;
+      border: 0;
+      transition: background 0.2s, transform 0.15s;
+      box-shadow: 0 10px 24px -10px var(--wa-glow);
+    }
+    .btn-wa:hover { background: var(--wa-hover); }
+    .btn-wa:active { transform: scale(0.99); }
+    .btn-wa svg { width: 18px; height: 18px; flex-shrink: 0; }
+    .booking-cta { margin-top: 6px; }
+    .booking-note {
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-dim);
+      margin: 10px 0 0;
+    }
+
+    /* ============================================================
+       TRUST STRIP
+       ============================================================ */
+    .trust-section {
+      background: var(--cenote);
+      padding: 40px 0;
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .trust-strip {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--limestone);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+    }
+    @media (min-width: 820px) { .trust-strip { grid-template-columns: repeat(4, 1fr); } }
+
+    .trust-cell {
+      padding: 20px 18px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      border-right: 1px solid var(--border-soft);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    @media (min-width: 820px) {
+      .trust-cell { border-bottom: 0; }
+      .trust-cell:last-child { border-right: 0; }
+    }
+    @media (max-width: 819px) {
+      .trust-cell:nth-child(2n) { border-right: 0; }
+      .trust-cell:nth-last-child(-n+2) { border-bottom: 0; }
+    }
+    .trust-ico {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: var(--brass-soft);
+      color: var(--brass);
+      border: 1px solid rgba(212, 163, 89, 0.2);
+    }
+    .trust-ico svg { width: 16px; height: 16px; }
+    .trust-label strong {
+      display: block;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--text);
+      line-height: 1.3;
+      letter-spacing: -0.008em;
+    }
+    .trust-label small {
+      display: block;
+      font-size: 11px;
+      color: var(--text-mute);
+      line-height: 1.5;
+      margin-top: 4px;
+    }
+    @media (min-width: 640px) {
+      .trust-label strong { font-size: 13.5px; }
+      .trust-label small { font-size: 11.5px; }
+    }
+
+    /* ============================================================
+       SECTION HEAD
+       ============================================================ */
+    .sec-head { max-width: 660px; margin-bottom: 34px; }
+    .sec-head.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+    /* ============================================================
+       ROUTES
+       ============================================================ */
+    .routes-section { background: var(--cenote); }
+    .routes-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+    @media (min-width: 720px) { .routes-grid { grid-template-columns: 1fr 1fr; gap: 24px; } }
+
+    .route-card {
+      background: var(--limestone);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s, border-color 0.25s, box-shadow 0.25s;
+    }
+    .route-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--brass);
+      box-shadow: 0 24px 54px -22px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(212, 163, 89, 0.08);
+    }
+
+    .route-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--cenote);
+      -webkit-touch-callout: none;
+      user-select: none;
+    }
+    .route-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .route-card:hover .route-media img { transform: scale(1.04); }
+    .route-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(14, 18, 17, 0.08) 0%, rgba(14, 18, 17, 0.75) 100%);
+      pointer-events: none;
+    }
+    .route-tag {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--cenote);
+      background: var(--brass);
+      padding: 4px 8px;
+      border-radius: 4px;
+      z-index: 2;
+      text-transform: uppercase;
+    }
+    .route-tag.outline {
+      background: rgba(14, 18, 17, 0.85);
+      color: var(--brass);
+      border: 1px solid rgba(212, 163, 89, 0.42);
+    }
+
+    .route-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .route-board {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      color: var(--text-mute);
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .route-board .code {
+      color: var(--text);
+      background: rgba(212, 163, 89, 0.12);
+      padding: 2px 6px;
+      border-radius: 3px;
+      border: 1px solid rgba(212, 163, 89, 0.22);
+    }
+    .route-board .arrow { color: var(--brass); }
+    .route-board .time {
+      margin-left: auto;
+      color: var(--brass);
+      font-size: 10px;
+      font-weight: 500;
+    }
+    .route-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 18.5px;
+      line-height: 1.25;
+      color: var(--text);
+      margin: 0;
+      letter-spacing: -0.018em;
+    }
+    .route-desc {
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--text-mute);
+      margin: 10px 0 0;
+    }
+    .route-cta { margin-top: auto; padding-top: 16px; }
+    .btn-wa-sm {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      background: var(--wa);
+      color: #fff;
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 16px;
+      border-radius: 9px;
+      transition: background 0.2s;
+    }
+    .btn-wa-sm:hover { background: var(--wa-hover); }
+    .btn-wa-sm svg { width: 15px; height: 15px; }
+
+    /* ============================================================
+       CREW / DRIVERS SECTION
+       ============================================================ */
+    .crew-section {
+      background: var(--limestone);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+    .crew-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+      background: var(--cenote);
+    }
+    @media (min-width: 860px) { .crew-split { grid-template-columns: 1fr 1.05fr; } }
+
+    .crew-media {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      background: var(--cenote);
+      -webkit-touch-callout: none;
+      user-select: none;
+    }
+    @media (min-width: 860px) { .crew-media { aspect-ratio: auto; min-height: 520px; } }
+    .crew-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      -webkit-user-drag: none;
+      pointer-events: none;
+    }
+    .crew-media::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(160deg, transparent 55%, rgba(14, 18, 17, 0.75) 100%);
+      pointer-events: none;
+    }
+    .crew-nameplate {
+      position: absolute;
+      left: 20px;
+      right: 20px;
+      bottom: 20px;
+      z-index: 2;
+      color: var(--text);
+    }
+    .crew-nameplate .mono {
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      color: var(--brass);
+      text-transform: uppercase;
+    }
+    .crew-nameplate h3 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 24px;
+      margin: 5px 0 0;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+    .crew-nameplate h3 .italic-accent {
+      color: var(--brass);
+      font-weight: 600;
+    }
+
+    .crew-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      background: var(--cenote);
+    }
+    @media (min-width: 860px) { .crew-body { padding: 36px 40px; } }
+    .crew-body .h-section { font-size: clamp(24px, 3.2vw, 32px); margin-top: 8px; }
+    .crew-body .lead { margin-top: 12px; }
+
+    .crew-names {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 20px 0 0;
+    }
+    .crew-name-chip {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--brass);
+      background: var(--brass-soft);
+      border: 1px solid rgba(212, 163, 89, 0.24);
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    .crew-traits {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 18px 0 0;
+    }
+    @media (max-width: 400px) { .crew-traits { grid-template-columns: 1fr; } }
+    .crew-trait {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .crew-trait svg {
+      width: 15px;
+      height: 15px;
+      color: var(--brass);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+    .crew-trait span {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text);
+      line-height: 1.4;
+    }
+
+    .crew-cta { margin-top: 22px; }
+
+    /* ============================================================
+       REVIEWS
+       ============================================================ */
+    .reviews-section { background: var(--cenote); }
+    .reviews-head {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    @media (min-width: 760px) {
+      .reviews-head { flex-direction: row; align-items: flex-end; justify-content: space-between; }
+    }
+    .reviews-score {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .reviews-score .stars { color: var(--brass); font-size: 13px; letter-spacing: -0.5px; }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    @media (min-width: 760px) { .reviews-grid { grid-template-columns: 1fr 1fr; gap: 22px; } }
+
+    .review-card {
+      background: var(--limestone);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+    }
+    @media (min-width: 640px) { .review-card { padding: 30px; } }
+    .review-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .review-stars { color: var(--brass); font-size: 14px; letter-spacing: -0.5px; }
+    .review-tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--brass);
+      background: var(--brass-soft);
+      border: 1px solid rgba(212, 163, 89, 0.2);
+      padding: 4px 8px;
+      border-radius: 4px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .review-quote {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 500;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text);
+      margin: 0;
+      flex: 1;
+      letter-spacing: -0.005em;
+    }
+    @media (min-width: 640px) { .review-quote { font-size: 16px; } }
+    .review-foot {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .review-name {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text);
+      margin: 0;
+      letter-spacing: -0.008em;
+    }
+    .review-source {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.05em;
+      color: var(--text-dim);
+      margin: 2px 0 0;
+      text-transform: uppercase;
+    }
+    .review-verify {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--brass);
+      white-space: nowrap;
+      transition: color 0.2s;
+    }
+    .review-verify:hover { color: var(--text); }
+
+    .reviews-foot { text-align: center; margin-top: 30px; }
+    .btn-outline-brass {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: transparent;
+      color: var(--brass);
+      border: 1px solid rgba(212, 163, 89, 0.42);
+      font-family: 'Manrope', sans-serif;
+      font-size: 13.5px;
+      font-weight: 600;
+      padding: 13px 24px;
+      border-radius: 10px;
+      transition: all 0.2s;
+    }
+    .btn-outline-brass:hover {
+      background: var(--brass-soft);
+      border-color: var(--brass);
+    }
+    .btn-outline-brass .stars { color: var(--brass); font-size: 12px; letter-spacing: -0.5px; }
+
+    /* ============================================================
+       STEPS
+       ============================================================ */
+    .steps-section {
+      background: var(--limestone);
+      border-top: 1px solid var(--border);
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 760px) { .steps-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; } }
+    .step-card {
+      background: var(--cenote);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .step-num {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--brass-soft);
+      color: var(--brass);
+      border: 1px solid rgba(212, 163, 89, 0.22);
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 500;
+      font-size: 12.5px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .step-card:last-child .step-num { background: var(--brass); color: var(--cenote); }
+    .step-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--text);
+      margin: 0;
+      letter-spacing: -0.012em;
+      line-height: 1.25;
+    }
+    .step-desc {
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--text-mute);
+      margin: 0;
+    }
+
+    /* ============================================================
+       FOOTER
+       ============================================================ */
+    .site-footer {
+      background: var(--cenote);
+      color: var(--text);
+      padding: 56px 0 96px;
+      border-top: 1px solid var(--border);
+    }
+    @media (min-width: 1024px) { .site-footer { padding: 64px 0 28px; } }
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid var(--border);
+    }
+    @media (min-width: 820px) { .footer-top { grid-template-columns: 1.2fr 1fr; gap: 44px; } }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 4px;
+    }
+    .footer-brand .wm-main { color: var(--text); font-size: 15px; }
+    .footer-loc {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--brass);
+      letter-spacing: 0.08em;
+      margin: 10px 0 0;
+      text-transform: uppercase;
+    }
+    .footer-about {
+      font-size: 13.5px;
+      line-height: 1.75;
+      color: var(--text-mute);
+      margin: 14px 0 0;
+      max-width: 460px;
+    }
+    .footer-info {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .footer-info-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--text);
+    }
+    .footer-info-row svg {
+      width: 16px;
+      height: 16px;
+      color: var(--brass);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .footer-info-row a { color: var(--text); font-weight: 600; }
+    .footer-info-row a:hover { color: var(--brass); }
+    .footer-cta { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .footer-cta .btn-wa { width: auto; display: inline-flex; padding: 12px 20px; font-size: 13px; }
+
+    .footer-rights {
+      font-size: 12px;
+      line-height: 1.75;
+      color: var(--text-mute);
+      margin: 0;
+    }
+    .footer-rights strong {
+      display: block;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--text);
+      margin-bottom: 8px;
+      letter-spacing: -0.008em;
+    }
+    .footer-rights .mono { color: var(--brass); font-size: 11px; }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--text-dim);
+    }
+    @media (min-width: 640px) {
+      .footer-bottom { flex-direction: row; justify-content: space-between; text-align: left; }
+    }
+    .credit {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      color: var(--text-mute);
+      transition: all 0.2s;
+    }
+    .credit:hover { border-color: rgba(212, 163, 89, 0.45); color: var(--text); }
+    .credit .heart { color: #E11D48; width: 12px; height: 12px; }
+    .credit .brand { color: var(--brass); font-weight: 700; }
+
+    /* ============================================================
+       STICKY MOBILE BAR
+       ============================================================ */
+    .sticky-bar {
+      position: fixed;
+      inset-inline: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(14, 18, 17, 0.97);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+      box-shadow: 0 -12px 30px rgba(0, 0, 0, 0.5);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+    }
+    @media (min-width: 1024px) { .sticky-bar { display: none; } }
+    .sticky-inner {
+      max-width: 520px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .sticky-rating {
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      color: var(--text);
+    }
+    .sticky-rating strong {
+      font-family: 'Manrope', sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .sticky-rating strong .star { color: var(--brass); }
+    .sticky-rating small {
+      font-size: 10px;
+      color: var(--text-mute);
+    }
+    .sticky-wa {
+      flex: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      background: var(--wa);
+      color: #fff;
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 14px;
+      border-radius: 10px;
+      transition: background 0.2s;
+      box-shadow: 0 8px 20px -8px var(--wa-glow);
+    }
+    .sticky-wa:hover { background: var(--wa-hover); }
+    .sticky-wa svg { width: 15px; height: 15px; flex-shrink: 0; }
+
+    /* ============================================================
+       PORTAL SHEETS
+       ============================================================ */
+    #sm-overlay-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 900;
+      background: rgba(0, 0, 0, 0.75);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+      transition: opacity 0.24s ease, visibility 0.24s ease;
+    }
+    #sm-overlay-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+      visibility: visible;
+    }
+
+    .sm-portal-sheet {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1000;
+      max-height: 88vh;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      background: var(--limestone);
+      border-top: 1px solid var(--border);
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+      padding: 18px 18px calc(18px + env(safe-area-inset-bottom, 0px));
+      box-shadow: var(--shadow-sheet);
+      transform: translateY(105%);
+      opacity: 0;
+      pointer-events: none;
+      visibility: hidden;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, visibility 0.22s ease;
+      will-change: transform, opacity;
+      color: var(--text);
+    }
+    .sm-portal-sheet.is-open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: auto;
+      visibility: visible;
+    }
+    @media (min-width: 768px) {
+      .sm-portal-sheet {
+        top: 50%;
+        left: 50%;
+        right: auto;
+        bottom: auto;
+        width: calc(100% - 32px);
+        max-width: 460px;
+        max-height: 86vh;
+        border-radius: 16px;
+        border: 1px solid var(--border);
+        padding: 22px;
+        transform: translate(-50%, -46%) scale(0.96);
+      }
+      .sm-portal-sheet.is-open { transform: translate(-50%, -50%) scale(1); }
+    }
+    .sheet-handle {
+      width: 40px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--border);
+      margin: 0 auto 14px;
+    }
+    @media (min-width: 768px) { .sheet-handle { display: none; } }
+    .sheet-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .sheet-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 19px;
+      color: var(--text);
+      margin: 3px 0 0;
+      letter-spacing: -0.018em;
+    }
+    .sheet-close {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 0;
+      background: rgba(255, 255, 255, 0.04);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s;
+    }
+    .sheet-close:hover { background: rgba(255, 255, 255, 0.08); }
+    .sheet-close svg { width: 15px; height: 15px; }
+
+    .sheet-options { display: flex; flex-direction: column; gap: 8px; }
+    .sheet-option {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      width: 100%;
+      text-align: left;
+      background: rgba(0, 0, 0, 0.28);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 13px;
+      transition: all 0.18s;
+      color: var(--text);
+    }
+    .sheet-option:hover { background: rgba(0, 0, 0, 0.45); border-color: var(--brass); }
+    .sheet-option.is-selected {
+      background: var(--brass-soft);
+      border-color: var(--brass);
+      box-shadow: 0 0 0 2px rgba(212, 163, 89, 0.14);
+    }
+    .opt-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--cenote);
+      background: var(--brass);
+      padding: 3px 6px;
+      border-radius: 4px;
+      flex-shrink: 0;
+      letter-spacing: 0.04em;
+    }
+    .sheet-option.is-selected .opt-code { background: var(--brass); color: var(--cenote); }
+    .opt-label {
+      flex: 1;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      line-height: 1.4;
+    }
+    .opt-meta {
+      display: block;
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--text-mute);
+      margin-top: 2px;
+    }
+    .opt-check {
+      color: var(--brass);
+      font-weight: 700;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+
+    /* ============================================================
+       CALENDAR
+       ============================================================ */
+    .cal-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .cal-nav {
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.28);
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s;
+    }
+    .cal-nav:hover { border-color: var(--brass); color: var(--brass); }
+    .cal-nav svg { width: 15px; height: 15px; }
+    .cal-label {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--text);
+      text-align: center;
+      flex: 1;
+      letter-spacing: -0.012em;
+    }
+    .cal-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 4px;
+    }
+    .cal-dow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--text-dim);
+      text-align: center;
+      padding: 4px 0 6px;
+      text-transform: uppercase;
+    }
+    .cal-day {
+      aspect-ratio: 1 / 1;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      background: transparent;
+      color: var(--text);
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.15s;
+    }
+    .cal-day:hover:not(:disabled) {
+      background: var(--brass-soft);
+      border-color: var(--brass);
+    }
+    .cal-day.is-out {
+      color: var(--text-dim);
+      opacity: 0.45;
+      cursor: default;
+    }
+    .cal-day.is-today {
+      border-color: var(--brass);
+      color: var(--brass);
+      font-weight: 700;
+    }
+    .cal-day.is-selected {
+      background: var(--brass);
+      border-color: var(--brass);
+      color: var(--cenote);
+      font-weight: 700;
+    }
+    .cal-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    .cal-action {
+      font-family: 'Manrope', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: rgba(0, 0, 0, 0.28);
+      color: var(--text);
+      transition: all 0.18s;
+    }
+    .cal-action:hover { border-color: var(--brass); color: var(--brass); }
+    .cal-action.primary {
+      background: var(--brass);
+      border-color: var(--brass);
+      color: var(--cenote);
+    }
+    .cal-action.primary:hover { background: var(--brass-deep); border-color: var(--brass-deep); color: var(--cenote); }
+    .cal-note {
+      font-size: 11px;
+      color: var(--text-dim);
+      text-align: center;
+      margin: 10px 0 0;
+    }
+
+    /* ============================================================
+       MEDIA PROTECTION
+       ============================================================ */
+    .media-guard,
+    .media-guard img {
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    /* ============================================================
+       REVEAL
+       ============================================================ */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .live-dot { animation: none; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       HEADER
+       ============================================================ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="wordmark" aria-label="Transfer Tulum — home">
+        <span class="wm-dot" aria-hidden="true"></span>
+        <span class="wm-main">TRANSFER TULUM</span>
+        <span class="live-pill"><span class="live-dot"></span>24/7</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <a href="#routes" data-i18n="nav_routes">Routes</a>
+        <a href="#crew" data-i18n="nav_crew">Crew</a>
+        <a href="#reviews" data-i18n="nav_reviews">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" id="lang-en" onclick="TulumEngine.setLanguage('en', true)" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" id="lang-es" onclick="TulumEngine.setLanguage('es', true)" aria-pressed="false">ES</button>
+        </div>
+        <a href="https://wa.me/529842414418" data-wa="general" target="_blank" rel="noopener noreferrer" class="btn-wa-header" aria-label="WhatsApp Transfer Tulum">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+          </svg>
+          <span data-i18n="nav_wa">WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================================================
+       HERO
+       ============================================================ -->
+  <section id="top" class="hero">
+    <div class="hero-media media-guard" aria-hidden="true">
+      <img src="hero.jpg" alt="" draggable="false" onerror="this.style.display='none'" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <a href="https://www.google.com/maps/search/?api=1&query=Transfer+tulum+La+Veleta+Tulum" target="_blank" rel="noopener noreferrer" class="authority-pill">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span data-i18n="hero_pill">4.9 · 117 Google Reviews</span>
+            <span class="sep">·</span>
+            <span data-i18n="hero_pill_loc">La Veleta, Tulum</span>
+          </a>
+
+          <h1 class="hero-h1" data-i18n-html="hero_h1">24/7 Safe &amp; Fair-Rate Private Transfers <span class="accent">in Tulum</span></h1>
+
+          <p class="hero-sub" data-i18n-html="hero_sub">Led by a vetted multi-driver team — <strong>Jorge, Julio, Vicente, Moses &amp; Edgar</strong>. Clean private A/C vans, <em>no tourist overcharging</em>, and flexible wait times for Playa del Carmen day trips and Tulum beach-club returns.</p>
+
+          <div class="fair-strip">
+            <span class="fair-strip-item" data-i18n="fair_strip_1">Fair pre-agreed rates</span>
+            <span class="fair-strip-item" data-i18n="fair_strip_2">Clean private A/C vans</span>
+            <span class="fair-strip-item" data-i18n="fair_strip_3">No meter surprises</span>
+          </div>
+
+          <div class="hero-perks">
+            <span class="hero-perk" data-i18n="hero_perk_1">TQO &amp; CUN airport pickups</span>
+            <span class="hero-perk" data-i18n="hero_perk_2">Direct WhatsApp confirmation</span>
+            <span class="hero-perk" data-i18n="hero_perk_3">24/7 · Late-night events</span>
+          </div>
+        </div>
+
+        <div class="hero-stack">
+          <div class="van-frame media-guard">
+            <img src="2.jpg" alt="Clean white private passenger van under warm resort lights" draggable="false" loading="lazy" />
+            <div class="van-caption">
+              <div>
+                <p class="van-label" data-i18n="van_label">Featured private van</p>
+                <p class="van-title" data-i18n="van_title">Clean A/C · 1–8 passengers</p>
+              </div>
+              <span class="van-chip">4.9★</span>
+            </div>
+          </div>
+
+          <!-- Booking Card -->
+          <div class="booking-card" aria-label="Booking form">
+            <div class="booking-top">
+              <span class="board">
+                <span>TQO</span>
+                <span class="arrow">→</span>
+                <span data-i18n="booking_top_dest">TULUM</span>
+              </span>
+              <span class="status"><span class="dot"></span><span data-i18n="booking_top_status">DISPATCH 24/7</span></span>
+            </div>
+            <div class="booking-inner">
+              <div class="booking-head">
+                <div>
+                  <p class="eyebrow" data-i18n="booking_eyebrow">Fair-Rate Quote</p>
+                  <h2 class="booking-title" data-i18n="booking_title">Plan Your Transfer</h2>
+                </div>
+                <div class="booking-seal" aria-hidden="true">
+                  <small>TULUM</small>
+                  <strong>4.9★</strong>
+                </div>
+              </div>
+
+              <div class="mode-tabs" role="tablist" aria-label="Service type">
+                <button type="button" class="mode-tab is-active" data-mode="airport" onclick="TulumEngine.setMode('airport')" role="tab" aria-selected="true" data-i18n="mode_airport">Airports (TQO / CUN)</button>
+                <button type="button" class="mode-tab" data-mode="local" onclick="TulumEngine.setMode('local')" role="tab" aria-selected="false" data-i18n="mode_local">Tulum, Events &amp; Riviera</button>
+              </div>
+
+              <form onsubmit="return false;" novalidate>
+                <div class="field field-flight is-visible" id="field-flight">
+                  <label class="field-label" for="flight-input" data-i18n="label_flight">Flight Number (Optional)</label>
+                  <input type="text" id="flight-input" class="flight-input" data-i18n-placeholder="flight_placeholder" placeholder="e.g. AA1234 / Y4 500" autocomplete="off" spellcheck="false" />
+                </div>
+
+                <div class="field">
+                  <span class="field-label" id="lbl-dest" data-i18n="label_dest">Destination</span>
+                  <button type="button" class="trigger" onclick="TulumEngine.openSheet('sheet-dest')" aria-haspopup="dialog" aria-labelledby="lbl-dest">
+                    <span class="trigger-badge" id="dest-badge">TQO</span>
+                    <span class="trigger-text" id="dest-text">TQO Airport → Tulum</span>
+                    <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+                  </button>
+                </div>
+
+                <div class="field">
+                  <span class="field-label" id="lbl-date" data-i18n="label_date">Date (Optional)</span>
+                  <button type="button" class="trigger" onclick="TulumEngine.openSheet('sheet-date')" aria-haspopup="dialog" aria-labelledby="lbl-date">
+                    <span class="trigger-icon" aria-hidden="true">📅</span>
+                    <span class="trigger-text is-placeholder" id="date-text" data-i18n="date_placeholder">Add date (optional)</span>
+                    <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+                  </button>
+                </div>
+
+                <div class="field">
+                  <span class="field-label" id="lbl-group" data-i18n="label_group">Group Size</span>
+                  <button type="button" class="trigger" onclick="TulumEngine.openSheet('sheet-group')" aria-haspopup="dialog" aria-labelledby="lbl-group">
+                    <span class="trigger-badge" id="group-badge">1–4</span>
+                    <span class="trigger-text" id="group-text">1–4 passengers · Private sedan</span>
+                    <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5"/></svg>
+                  </button>
+                </div>
+
+                <a href="https://wa.me/529842414418" data-wa="booking" target="_blank" rel="noopener noreferrer" class="btn-wa booking-cta">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/>
+                  </svg>
+                  <span data-i18n="cta_book">Check Fair Rate on WhatsApp</span>
+                </a>
+                <p class="booking-note" data-i18n="booking_note">Direct WhatsApp · No hidden fees · 24/7 dispatch</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TRUST STRIP
+       ============================================================ -->
+  <section class="trust-section">
+    <div class="container">
+      <div class="trust-strip reveal">
+        <div class="trust-cell">
+          <div class="trust-ico">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          </div>
+          <div class="trust-label">
+            <strong data-i18n="trust_1_title">4.9★ · 117+ Reviews</strong>
+            <small data-i18n="trust_1_desc">Verified Google reviews from real Tulum travelers.</small>
+          </div>
+        </div>
+        <div class="trust-cell">
+          <div class="trust-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div class="trust-label">
+            <strong data-i18n="trust_2_title">Fair &amp; Transparent Rates</strong>
+            <small data-i18n="trust_2_desc">Pre-agreed quotes. No meter surprises.</small>
+          </div>
+        </div>
+        <div class="trust-cell">
+          <div class="trust-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div class="trust-label">
+            <strong data-i18n="trust_3_title">Open 24/7</strong>
+            <small data-i18n="trust_3_desc">Late flights and night events welcome.</small>
+          </div>
+        </div>
+        <div class="trust-cell">
+          <div class="trust-ico">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg>
+          </div>
+          <div class="trust-label">
+            <strong data-i18n="trust_4_title">Direct WhatsApp Confirmation</strong>
+            <small data-i18n="trust_4_desc">Fast reply from your assigned driver.</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ROUTES
+       ============================================================ -->
+  <section id="routes" class="routes-section section-pad">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="routes_eyebrow">Routes &amp; Services</p>
+        <h2 class="h-section" data-i18n-html="routes_title">Where we <span class="accent">take you</span></h2>
+        <p class="lead" data-i18n="routes_lead">Tap any card to open a pre-filled WhatsApp quote for that exact route. No invented fares — just a fair, transparent rate from the local team.</p>
+      </div>
+
+      <div class="routes-grid">
+        <!-- Card 1: TQO -->
+        <article class="route-card reveal">
+          <div class="route-media media-guard">
+            <img src="2.jpg" alt="Private van pickup at Tulum International Airport" draggable="false" loading="lazy" />
+            <span class="route-tag" data-i18n="card1_tag">TQO</span>
+          </div>
+          <div class="route-body">
+            <div class="route-board">
+              <span class="code">TQO</span>
+              <span class="arrow">→</span>
+              <span class="code">TULUM</span>
+              <span class="time">~45–50 min</span>
+            </div>
+            <h3 class="route-title" data-i18n="card1_title">Tulum Airport (TQO) ↔ Tulum</h3>
+            <p class="route-desc" data-i18n="card1_desc">Stress-free private pickups from Felipe Carrillo Puerto Airport to La Veleta, Aldea Zama, Centro, or the Hotel Zone — clean A/C van and luggage help included.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/529842414418" data-wa="route_tqo" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="card_cta">Check Fair Rate on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2: CUN -->
+        <article class="route-card reveal">
+          <div class="route-media media-guard">
+            <img src="5.jpg" alt="Uniformed driver greeting guest outside airport terminal" draggable="false" loading="lazy" />
+            <span class="route-tag outline" data-i18n="card2_tag">CUN</span>
+          </div>
+          <div class="route-body">
+            <div class="route-board">
+              <span class="code">CUN</span>
+              <span class="arrow">→</span>
+              <span class="code">TULUM</span>
+              <span class="time">~2 hrs</span>
+            </div>
+            <h3 class="route-title" data-i18n="card2_title">Cancún Airport (CUN) ↔ Tulum</h3>
+            <p class="route-desc" data-i18n="card2_desc">Comfortable door-to-door private A/C transfers between Cancún International Airport and your Tulum hotel, villa, or Airbnb — no shared shuttles, no surprise stops.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/529842414418" data-wa="route_cun" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="card_cta">Check Fair Rate on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3: Playa del Carmen -->
+        <article class="route-card reveal">
+          <div class="route-media media-guard">
+            <img src="3.jpg" alt="Happy group inside the van at night on a Playa del Carmen round-trip" draggable="false" loading="lazy" />
+            <span class="route-tag" data-i18n="card3_tag">Round-trip</span>
+          </div>
+          <div class="route-body">
+            <div class="route-board">
+              <span class="code">TULUM</span>
+              <span class="arrow">→</span>
+              <span class="code">PDC</span>
+              <span class="time">wait-time</span>
+            </div>
+            <h3 class="route-title" data-i18n="card3_title">Playa del Carmen &amp; Riviera Maya Round-Trips</h3>
+            <p class="route-desc" data-i18n="card3_desc">Flexible private trips to Playa del Carmen, cenotes, or the Tulum ruins — driver wait-time included while you explore, shop, or dine. No taxis, no haggling, no rush.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/529842414418" data-wa="route_pdc" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="card_cta">Check Fair Rate on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4: Hotel Zone & Events -->
+        <article class="route-card reveal">
+          <div class="route-media media-guard">
+            <img src="4.jpg" alt="Tulum Hotel Zone beach clubs and late-night events" draggable="false" loading="lazy" />
+            <span class="route-tag" data-i18n="card4_tag">24/7 events</span>
+          </div>
+          <div class="route-body">
+            <div class="route-board">
+              <span class="code">TULUM</span>
+              <span class="arrow">→</span>
+              <span class="code">HOTEL ZONE</span>
+              <span class="time">24/7</span>
+            </div>
+            <h3 class="route-title" data-i18n="card4_title">Hotel Zone, Beach Clubs &amp; Late-Night Events</h3>
+            <p class="route-desc" data-i18n="card4_desc">Reliable pickups and flexible return times for Tulum beach clubs, restaurants, and late-night events — no haggling outside at 2 AM, no meter roulette on the jungle road.</p>
+            <div class="route-cta">
+              <a href="https://wa.me/529842414418" data-wa="route_events" target="_blank" rel="noopener noreferrer" class="btn-wa-sm">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+                <span data-i18n="card_cta">Check Fair Rate on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CREW
+       ============================================================ -->
+  <section id="crew" class="crew-section section-pad">
+    <div class="container">
+      <div class="crew-split reveal">
+        <div class="crew-media media-guard">
+          <img src="1.jpg" alt="Transfer Tulum vetted driver with ID badge and happy guests" draggable="false" loading="lazy" />
+          <div class="crew-nameplate">
+            <p class="mono" data-i18n="crew_label">Your vetted drivers</p>
+            <h3 data-i18n-html="crew_title">Real Drivers, <span class="italic-accent">Real Vans</span>, Zero Games</h3>
+          </div>
+        </div>
+        <div class="crew-body">
+          <p class="eyebrow" data-i18n="crew_eyebrow">The Team</p>
+          <h2 class="h-section" data-i18n-html="crew_body_title">A vetted local crew, <span class="accent">not a call center</span></h2>
+          <p class="lead" data-i18n="crew_desc">Every driver is uniformed, ID-badged, and stays in constant WhatsApp communication from pickup to drop-off. Clean private vans, careful driving, and fair pre-agreed rates — the exact things the reviews below name by heart.</p>
+
+          <div class="crew-names">
+            <span class="crew-name-chip">Jorge</span>
+            <span class="crew-name-chip">Julio</span>
+            <span class="crew-name-chip">Vicente</span>
+            <span class="crew-name-chip">Moses</span>
+            <span class="crew-name-chip">Edgar</span>
+          </div>
+
+          <div class="crew-traits">
+            <div class="crew-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="crew_trait_1">Uniform IDs &amp; vetted team</span>
+            </div>
+            <div class="crew-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="crew_trait_2">Spotless A/C vans</span>
+            </div>
+            <div class="crew-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="crew_trait_3">Live WhatsApp updates</span>
+            </div>
+            <div class="crew-trait">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="crew_trait_4">Fair, transparent pricing</span>
+            </div>
+          </div>
+
+          <div class="crew-cta">
+            <a href="https://wa.me/529842414418" data-wa="crew" target="_blank" rel="noopener noreferrer" class="btn-wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+              <span data-i18n="crew_cta">Message the Team on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       REVIEWS
+       ============================================================ -->
+  <section id="reviews" class="reviews-section section-pad">
+    <div class="container">
+      <div class="reviews-head reveal">
+        <div>
+          <div class="reviews-score">
+            <span class="stars" aria-hidden="true">★★★★★</span>
+            <span class="eyebrow" style="margin:0" data-i18n="reviews_eyebrow">4.9★ · 117 Google Reviews</span>
+          </div>
+          <h2 class="h-section" data-i18n-html="reviews_title">What travelers <span class="accent">actually say</span></h2>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span class="review-tag" data-i18n="rev1_tag">Fairest rates</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="rev1_text">"In a place where taxis often overcharge tourists, Transfer Tulum gave us the fairest rates — driver Jorge was punctual, friendly, and made the whole trip easy."</blockquote>
+          <div class="review-foot">
+            <div>
+              <p class="review-name">Eduardo Romero Montoya</p>
+              <p class="review-source" data-i18n="rev_source">Verified Google Review</p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Transfer+tulum+La+Veleta+Tulum" target="_blank" rel="noopener noreferrer" class="review-verify" data-i18n="rev_verify">Verify on Google ↗</a>
+          </div>
+        </article>
+
+        <article class="review-card reveal">
+          <div class="review-top">
+            <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            <span class="review-tag" data-i18n="rev2_tag">Playa day trip</span>
+          </div>
+          <blockquote class="review-quote" data-i18n="rev2_text">"Moses was super attentive — he waited several hours during our Playa del Carmen trip and kept great communication from start to finish."</blockquote>
+          <div class="review-foot">
+            <div>
+              <p class="review-name">Ángel Cortés</p>
+              <p class="review-source" data-i18n="rev_source">Verified Google Review</p>
+            </div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Transfer+tulum+La+Veleta+Tulum" target="_blank" rel="noopener noreferrer" class="review-verify" data-i18n="rev_verify">Verify on Google ↗</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="reviews-foot reveal">
+        <a href="https://www.google.com/maps/search/?api=1&query=Transfer+tulum+La+Veleta+Tulum" target="_blank" rel="noopener noreferrer" class="btn-outline-brass">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span data-i18n="reviews_all_cta">Read all 117 reviews on Google ↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STEPS
+       ============================================================ -->
+  <section class="steps-section section-pad">
+    <div class="container">
+      <div class="sec-head center reveal">
+        <p class="eyebrow" data-i18n="steps_eyebrow">Simple 3-Step Flow</p>
+        <h2 class="h-section" data-i18n-html="steps_title">From WhatsApp to <span class="accent">your door</span></h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card reveal">
+          <div class="step-num">01</div>
+          <h3 class="step-title" data-i18n="step1_title">Tap WhatsApp</h3>
+          <p class="step-desc" data-i18n="step1_desc">Send your pickup point, destination, and group size. The team replies fast — even at 2 AM.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">02</div>
+          <h3 class="step-title" data-i18n="step2_title">Get a Fair Fixed Quote</h3>
+          <p class="step-desc" data-i18n="step2_desc">A clear, pre-agreed rate and confirmed vehicle before you commit. No meters, no surprises.</p>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">03</div>
+          <h3 class="step-title" data-i18n="step3_title">Ride Stress-Free 24/7</h3>
+          <p class="step-desc" data-i18n="step3_desc">Your driver arrives on time in a clean A/C van, helps with luggage, and gets you there safely.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand">
+            <span class="wm-dot" aria-hidden="true"></span>
+            <span class="wm-main">TRANSFER TULUM</span>
+          </div>
+          <p class="footer-loc" data-i18n="footer_loc">La Veleta · Tulum · Quintana Roo</p>
+          <p class="footer-about" data-i18n="footer_about">Fair pre-agreed rates, clean private A/C vans, and 24/7 pickups across Tulum, TQO &amp; CUN airports, Playa del Carmen, and the Riviera Maya. A vetted local driver team — not a call center.</p>
+
+          <div class="footer-info">
+            <div class="footer-info-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              <span data-i18n="footer_address">La Veleta, 77760 Tulum, Q.R., Mexico</span>
+            </div>
+            <div class="footer-info-row">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+              <a href="tel:+529842414418">+52 984 241 4418</a>
+            </div>
+            <div class="footer-info-row">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span data-i18n="footer_hours">Open 24/7 · Monday–Sunday</span>
+            </div>
+          </div>
+
+          <div class="footer-cta">
+            <a href="https://wa.me/529842414418" data-wa="general" target="_blank" rel="noopener noreferrer" class="btn-wa">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+              <span data-i18n="footer_cta">Message Transfer Tulum on WhatsApp</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <p class="footer-rights">
+            <strong data-i18n="footer_rights_title">Tulum · Riviera Maya</strong>
+            <span data-i18n="footer_rights_desc">TQO &amp; CUN airport pickups, Playa del Carmen day trips, cenotes, Tulum ruins, and late-night beach club returns. Fair pre-agreed rates, verified by 117 Google reviews.</span>
+            <span class="mono" style="display:block;margin-top:10px;color:#D4A359;">TQO · CUN · 24/7 · EN · ES</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> Transfer Tulum. <span data-i18n="footer_rights">All rights reserved.</span></p>
+        <a href="https://studiomogli.com" target="_blank" rel="noopener noreferrer" class="credit">
+          <span data-i18n="credit_prefix">Made with</span>
+          <svg class="heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <span data-i18n="credit_by">by</span>
+          <span class="brand">Studio Mogli</span>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       STICKY MOBILE BAR
+       ============================================================ -->
+  <div class="sticky-bar">
+    <div class="sticky-inner">
+      <div class="sticky-rating">
+        <strong>4.9 <span class="star">★</span></strong>
+        <small data-i18n="sticky_reviews">117 Google Reviews</small>
+      </div>
+      <a href="https://wa.me/529842414418" data-wa="general" target="_blank" rel="noopener noreferrer" class="sticky-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2C6.506 2 2.012 6.494 2.012 12.02c0 1.766.461 3.49 1.337 5.008L2 22l5.106-1.339a9.975 9.975 0 0 0 4.925 1.298h.004c5.524 0 10.018-4.494 10.018-10.02C22.053 6.494 17.555 2 12.031 2zm5.847 14.234c-.246.693-1.44 1.326-1.984 1.409-.506.077-1.158.109-1.869-.117-.431-.137-.986-.32-1.693-.625-2.976-1.285-4.92-4.293-5.069-4.492-.148-.199-1.21-1.61-1.21-3.071 0-1.461.766-2.18 1.038-2.478.272-.298.594-.373.792-.373.198 0 .396.002.57.011.183.009.429-.07.671.512.247.595.841 2.056.915 2.205.074.149.124.323.025.521-.099.198-.149.323-.297.496-.149.174-.313.389-.446.521-.148.148-.303.309-.13.607.173.298.771 1.273 1.655 2.062 1.137 1.014 2.096 1.328 2.393 1.477.297.149.47.124.644-.074.173-.198.743-.868.941-1.166.198-.298.396-.248.668-.149.272.099 1.732.817 2.03.966.297.149.495.223.569.347.074.124.074.719-.172 1.412z"/></svg>
+        <span data-i18n="sticky_cta">Book on WhatsApp</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ROOT-LEVEL PORTAL OVERLAYS
+       ============================================================ -->
+  <div id="sm-overlay-backdrop" aria-hidden="true" onclick="TulumEngine.closeAllSheets()"></div>
+
+  <!-- Destination Sheet -->
+  <div id="sheet-dest" role="dialog" aria-modal="true" aria-labelledby="sheet-dest-title" class="sm-portal-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow" data-i18n="sheet_dest_eyebrow">Booking · Step 1</p>
+        <h3 id="sheet-dest-title" class="sheet-title" data-i18n="label_dest">Destination</h3>
+      </div>
+      <button type="button" class="sheet-close" onclick="TulumEngine.closeAllSheets()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="dest-options" class="sheet-options" role="listbox" aria-label="Destination options"></div>
+  </div>
+
+  <!-- Date Sheet -->
+  <div id="sheet-date" role="dialog" aria-modal="true" aria-labelledby="sheet-date-title" class="sm-portal-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow" data-i18n="sheet_date_eyebrow">Booking · Optional</p>
+        <h3 id="sheet-date-title" class="sheet-title" data-i18n="label_date">Date (Optional)</h3>
+      </div>
+      <button type="button" class="sheet-close" onclick="TulumEngine.closeAllSheets()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="cal-top">
+      <button type="button" class="cal-nav" onclick="TulumEngine.prevMonth()" aria-label="Previous month">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"/></svg>
+      </button>
+      <div class="cal-label" id="cal-label">—</div>
+      <button type="button" class="cal-nav" onclick="TulumEngine.nextMonth()" aria-label="Next month">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+      </button>
+    </div>
+
+    <div class="cal-grid" id="cal-grid" role="grid" aria-label="Calendar"></div>
+
+    <div class="cal-actions">
+      <button type="button" class="cal-action" onclick="TulumEngine.clearDate()" data-i18n="cal_clear">Clear</button>
+      <button type="button" class="cal-action primary" onclick="TulumEngine.pickToday()" data-i18n="cal_today">Today</button>
+    </div>
+    <p class="cal-note" data-i18n="cal_note">Dates use your local timezone. Optional — you can also just message the team.</p>
+  </div>
+
+  <!-- Group Size Sheet -->
+  <div id="sheet-group" role="dialog" aria-modal="true" aria-labelledby="sheet-group-title" class="sm-portal-sheet">
+    <div class="sheet-handle"></div>
+    <div class="sheet-head">
+      <div>
+        <p class="eyebrow" data-i18n="sheet_group_eyebrow">Booking · Step 2</p>
+        <h3 id="sheet-group-title" class="sheet-title" data-i18n="label_group">Group Size</h3>
+      </div>
+      <button type="button" class="sheet-close" onclick="TulumEngine.closeAllSheets()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div id="group-options" class="sheet-options" role="listbox" aria-label="Group size options"></div>
+  </div>
+
+  <!-- ============================================================
+       ENGINE
+       ============================================================ -->
+  <script>
+    window.TulumEngine = (function () {
+      'use strict';
+
+      var WA_BASE = 'https://wa.me/529842414418';
+      var LANG_KEY = 'transfer_tulum_lang';
+
+      var currentLang = 'en';
+      var state = {
+        mode: 'airport',
+        destination: 'tqo-tulum',
+        date: null,
+        group: 'g1-4',
+        flight: ''
+      };
+      var cal = { viewYear: 0, viewMonth: 0 };
+
+      var DESTINATIONS = {
+        airport: [
+          { id: 'tqo-tulum', code: 'TQO', en: 'TQO Airport → Tulum (La Veleta / Aldea Zama / Centro / Hotel Zone)', es: 'Aeropuerto TQO → Tulum (La Veleta / Aldea Zama / Centro / Hotel Zone)' },
+          { id: 'tqo-la-veleta', code: 'TQO', en: 'TQO Airport → La Veleta', es: 'Aeropuerto TQO → La Veleta' },
+          { id: 'tqo-aldea-zama', code: 'TQO', en: 'TQO Airport → Aldea Zama', es: 'Aeropuerto TQO → Aldea Zama' },
+          { id: 'tqo-centro', code: 'TQO', en: 'TQO Airport → Tulum Centro', es: 'Aeropuerto TQO → Tulum Centro' },
+          { id: 'tqo-hotel-zone', code: 'TQO', en: 'TQO Airport → Tulum Hotel Zone', es: 'Aeropuerto TQO → Zona Hotelera de Tulum' },
+          { id: 'cun-tulum', code: 'CUN', en: 'CUN Airport → Tulum', es: 'Aeropuerto CUN → Tulum' },
+          { id: 'tulum-tqo', code: 'TQO', en: 'Tulum → TQO Airport (drop-off)', es: 'Tulum → Aeropuerto TQO (salida)' },
+          { id: 'tulum-cun', code: 'CUN', en: 'Tulum → CUN Airport (drop-off)', es: 'Tulum → Aeropuerto CUN (salida)' }
+        ],
+        local: [
+          { id: 'hotel-zone', code: 'HZ', en: 'Hotel Zone & Beach Clubs', es: 'Zona Hotelera y Beach Clubs' },
+          { id: 'events', code: 'EVT', en: 'Late-Night Event Pickup & Flexible Return', es: 'Recogida Nocturna de Eventos y Regreso Flexible' },
+          { id: 'pdc', code: 'PDC', en: 'Playa del Carmen Round-Trip (Driver Wait Included)', es: 'Ida y Vuelta a Playa del Carmen (Espera Incluida)' },
+          { id: 'cenotes', code: 'CEN', en: 'Cenotes & Tulum Ruins', es: 'Cenotes y Ruinas de Tulum' },
+          { id: 'custom', code: 'FLX', en: 'Custom Private Charter', es: 'Charter Privado a la Medida' }
+        ]
+      };
+
+      var GROUPS = [
+        { id: 'g1-4', badge: '1–4', en: '1–4 passengers', es: '1–4 pasajeros', meta_en: 'Private sedan · A/C', meta_es: 'Sedán privado · A/C' },
+        { id: 'g5-8', badge: '5–8', en: '5–8 passengers', es: '5–8 pasajeros', meta_en: 'Private van · A/C', meta_es: 'Van privada · A/C' },
+        { id: 'g9plus', badge: '9+', en: '9+ passengers', es: '9+ pasajeros', meta_en: 'Group van · multiple vehicles', meta_es: 'Van grupal · vehículos múltiples' }
+      ];
+
+      var ROUTE_MESSAGES = {
+        route_tqo: {
+          en: "Hi Transfer Tulum, I'd like a fair-rate quote for a TQO Airport ↔ Tulum private transfer. Date, flight time and group size:",
+          es: "Hola Transfer Tulum, quisiera cotizar una tarifa justa para un traslado privado Aeropuerto TQO ↔ Tulum. Fecha, hora de vuelo y cantidad de personas:"
+        },
+        route_cun: {
+          en: "Hi Transfer Tulum, I'd like a fair-rate quote for a CUN Airport ↔ Tulum private transfer. Date, flight time and group size:",
+          es: "Hola Transfer Tulum, quisiera cotizar una tarifa justa para un traslado privado Aeropuerto CUN ↔ Tulum. Fecha, hora de vuelo y cantidad de personas:"
+        },
+        route_pdc: {
+          en: "Hi Transfer Tulum, I'd like a fair-rate quote for a Playa del Carmen (or Riviera Maya) round-trip. Date, pickup time and group size:",
+          es: "Hola Transfer Tulum, quisiera cotizar una tarifa justa para un viaje ida y vuelta a Playa del Carmen (o Riviera Maya). Fecha, hora de recogida y cantidad de personas:"
+        },
+        route_events: {
+          en: "Hi Transfer Tulum, I'd like a fair-rate quote for a Tulum Hotel Zone / beach club / late-night event transfer. Date, time and group size:",
+          es: "Hola Transfer Tulum, quisiera cotizar una tarifa justa para un traslado a Zona Hotelera / beach club / evento nocturno en Tulum. Fecha, hora y cantidad de personas:"
+        },
+        crew: {
+          en: "Hi Transfer Tulum team, I found your site. I'd like to ask about availability and confirm a driver.",
+          es: "Hola equipo Transfer Tulum, los encontré por su sitio. Quisiera consultar disponibilidad y confirmar un chofer."
+        },
+        general: {
+          en: "Hi Transfer Tulum, I'd like a fair-rate quote for a private transfer in Tulum.",
+          es: "Hola Transfer Tulum, quisiera cotizar una tarifa justa para un traslado privado en Tulum."
+        }
+      };
+
+      var I18N = {
+        en: {
+          nav_routes: 'Routes',
+          nav_crew: 'Crew',
+          nav_reviews: 'Reviews',
+          nav_wa: 'WhatsApp',
+
+          hero_pill: '4.9 · 117 Google Reviews',
+          hero_pill_loc: 'La Veleta, Tulum',
+          hero_h1: '24/7 Safe & Fair-Rate Private Transfers <span class="accent">in Tulum</span>',
+          hero_sub: 'Led by a vetted multi-driver team — <strong>Jorge, Julio, Vicente, Moses &amp; Edgar</strong>. Clean private A/C vans, <em>no tourist overcharging</em>, and flexible wait times for Playa del Carmen day trips and Tulum beach-club returns.',
+          fair_strip_1: 'Fair pre-agreed rates',
+          fair_strip_2: 'Clean private A/C vans',
+          fair_strip_3: 'No meter surprises',
+          hero_perk_1: 'TQO & CUN airport pickups',
+          hero_perk_2: 'Direct WhatsApp confirmation',
+          hero_perk_3: '24/7 · Late-night events',
+
+          van_label: 'Featured private van',
+          van_title: 'Clean A/C · 1–8 passengers',
+
+          booking_top_dest: 'TULUM',
+          booking_top_status: 'DISPATCH 24/7',
+          booking_eyebrow: 'Fair-Rate Quote',
+          booking_title: 'Plan Your Transfer',
+          mode_airport: 'Airports (TQO / CUN)',
+          mode_local: 'Tulum, Events & Riviera',
+          label_flight: 'Flight Number (Optional)',
+          flight_placeholder: 'e.g. AA1234 / Y4 500',
+          label_dest: 'Destination',
+          label_date: 'Date (Optional)',
+          label_group: 'Group Size',
+          date_placeholder: 'Add date (optional)',
+          cta_book: 'Check Fair Rate on WhatsApp',
+          booking_note: 'Direct WhatsApp · No hidden fees · 24/7 dispatch',
+
+          trust_1_title: '4.9★ · 117+ Reviews',
+          trust_1_desc: 'Verified Google reviews from real Tulum travelers.',
+          trust_2_title: 'Fair & Transparent Rates',
+          trust_2_desc: 'Pre-agreed quotes. No meter surprises.',
+          trust_3_title: 'Open 24/7',
+          trust_3_desc: 'Late flights and night events welcome.',
+          trust_4_title: 'Direct WhatsApp Confirmation',
+          trust_4_desc: 'Fast reply from your assigned driver.',
+
+          routes_eyebrow: 'Routes & Services',
+          routes_title: 'Where we <span class="accent">take you</span>',
+          routes_lead: 'Tap any card to open a pre-filled WhatsApp quote for that exact route. No invented fares — just a fair, transparent rate from the local team.',
+          card1_tag: 'TQO',
+          card1_title: 'Tulum Airport (TQO) ↔ Tulum',
+          card1_desc: 'Stress-free private pickups from Felipe Carrillo Puerto Airport to La Veleta, Aldea Zama, Centro, or the Hotel Zone — clean A/C van and luggage help included.',
+          card2_tag: 'CUN',
+          card2_title: 'Cancún Airport (CUN) ↔ Tulum',
+          card2_desc: 'Comfortable door-to-door private A/C transfers between Cancún International Airport and your Tulum hotel, villa, or Airbnb — no shared shuttles, no surprise stops.',
+          card3_tag: 'Round-trip',
+          card3_title: 'Playa del Carmen & Riviera Maya Round-Trips',
+          card3_desc: 'Flexible private trips to Playa del Carmen, cenotes, or the Tulum ruins — driver wait-time included while you explore, shop, or dine. No taxis, no haggling, no rush.',
+          card4_tag: '24/7 events',
+          card4_title: 'Hotel Zone, Beach Clubs & Late-Night Events',
+          card4_desc: 'Reliable pickups and flexible return times for Tulum beach clubs, restaurants, and late-night events — no haggling outside at 2 AM, no meter roulette on the jungle road.',
+          card_cta: 'Check Fair Rate on WhatsApp',
+
+          crew_label: 'Your vetted drivers',
+          crew_title: 'Real Drivers, <span class="italic-accent">Real Vans</span>, Zero Games',
+          crew_eyebrow: 'The Team',
+          crew_body_title: 'A vetted local crew, <span class="accent">not a call center</span>',
+          crew_desc: 'Every driver is uniformed, ID-badged, and stays in constant WhatsApp communication from pickup to drop-off. Clean private vans, careful driving, and fair pre-agreed rates — the exact things the reviews below name by heart.',
+          crew_trait_1: 'Uniform IDs & vetted team',
+          crew_trait_2: 'Spotless A/C vans',
+          crew_trait_3: 'Live WhatsApp updates',
+          crew_trait_4: 'Fair, transparent pricing',
+          crew_cta: 'Message the Team on WhatsApp',
+
+          reviews_eyebrow: '4.9★ · 117 Google Reviews',
+          reviews_title: 'What travelers <span class="accent">actually say</span>',
+          rev1_tag: 'Fairest rates',
+          rev1_text: '"In a place where taxis often overcharge tourists, Transfer Tulum gave us the fairest rates — driver Jorge was punctual, friendly, and made the whole trip easy."',
+          rev2_tag: 'Playa day trip',
+          rev2_text: '"Moses was super attentive — he waited several hours during our Playa del Carmen trip and kept great communication from start to finish."',
+          rev_source: 'Verified Google Review',
+          rev_verify: 'Verify on Google ↗',
+          reviews_all_cta: 'Read all 117 reviews on Google ↗',
+
+          steps_eyebrow: 'Simple 3-Step Flow',
+          steps_title: 'From WhatsApp to <span class="accent">your door</span>',
+          step1_title: 'Tap WhatsApp',
+          step1_desc: 'Send your pickup point, destination, and group size. The team replies fast — even at 2 AM.',
+          step2_title: 'Get a Fair Fixed Quote',
+          step2_desc: 'A clear, pre-agreed rate and confirmed vehicle before you commit. No meters, no surprises.',
+          step3_title: 'Ride Stress-Free 24/7',
+          step3_desc: 'Your driver arrives on time in a clean A/C van, helps with luggage, and gets you there safely.',
+
+          footer_loc: 'La Veleta · Tulum · Quintana Roo',
+          footer_about: 'Fair pre-agreed rates, clean private A/C vans, and 24/7 pickups across Tulum, TQO & CUN airports, Playa del Carmen, and the Riviera Maya. A vetted local driver team — not a call center.',
+          footer_address: 'La Veleta, 77760 Tulum, Q.R., Mexico',
+          footer_hours: 'Open 24/7 · Monday–Sunday',
+          footer_cta: 'Message Transfer Tulum on WhatsApp',
+          footer_rights_title: 'Tulum · Riviera Maya',
+          footer_rights_desc: 'TQO & CUN airport pickups, Playa del Carmen day trips, cenotes, Tulum ruins, and late-night beach club returns. Fair pre-agreed rates, verified by 117 Google reviews.',
+          footer_rights: 'All rights reserved.',
+          credit_prefix: 'Made with',
+          credit_by: 'by',
+
+          sticky_reviews: '117 Google Reviews',
+          sticky_cta: 'Book on WhatsApp',
+
+          sheet_dest_eyebrow: 'Booking · Step 1',
+          sheet_date_eyebrow: 'Booking · Optional',
+          sheet_group_eyebrow: 'Booking · Step 2',
+          cal_clear: 'Clear',
+          cal_today: 'Today',
+          cal_note: 'Dates use your local timezone. Optional — you can also just message the team.',
+
+          wa_summary_header: '--- Traducción para Transfer Tulum ---'
+        },
+        es: {
+          nav_routes: 'Rutas',
+          nav_crew: 'Equipo',
+          nav_reviews: 'Reseñas',
+          nav_wa: 'WhatsApp',
+
+          hero_pill: '4.9 · 117 reseñas de Google',
+          hero_pill_loc: 'La Veleta, Tulum',
+          hero_h1: 'Traslados Privados 24/7 con Tarifas Justas <span class="accent">en Tulum</span>',
+          hero_sub: 'Equipo local verificado — <strong>Jorge, Julio, Vicente, Moses y Edgar</strong>. Vans privadas limpias con A/C, <em>sin sobreprecios para turistas</em> y tiempos de espera flexibles para viajes a Playa del Carmen y regresos de beach clubs en Tulum.',
+          fair_strip_1: 'Tarifas justas acordadas',
+          fair_strip_2: 'Vans privadas limpias con A/C',
+          fair_strip_3: 'Sin sorpresas en el taxímetro',
+          hero_perk_1: 'Recogidas en TQO y CUN',
+          hero_perk_2: 'Confirmación directa por WhatsApp',
+          hero_perk_3: '24/7 · Eventos nocturnos',
+
+          van_label: 'Van privada destacada',
+          van_title: 'A/C limpio · 1–8 pasajeros',
+
+          booking_top_dest: 'TULUM',
+          booking_top_status: 'DISPATCH 24/7',
+          booking_eyebrow: 'Tarifa Justa',
+          booking_title: 'Planifica Tu Traslado',
+          mode_airport: 'Aeropuertos (TQO / CUN)',
+          mode_local: 'Tulum, Eventos y Riviera',
+          label_flight: 'Número de vuelo (Opcional)',
+          flight_placeholder: 'Ej: AA1234 / Y4 500',
+          label_dest: 'Destino',
+          label_date: 'Fecha (Opcional)',
+          label_group: 'Tamaño del Grupo',
+          date_placeholder: 'Agregar fecha (opcional)',
+          cta_book: 'Cotizar Tarifa Justa',
+          booking_note: 'WhatsApp directo · Sin cargos ocultos · Despacho 24/7',
+
+          trust_1_title: '4.9★ · 117+ reseñas',
+          trust_1_desc: 'Reseñas verificadas de viajeros reales en Tulum.',
+          trust_2_title: 'Tarifas Justas y Transparentes',
+          trust_2_desc: 'Cotización acordada por adelantado. Sin sorpresas.',
+          trust_3_title: 'Abierto 24/7',
+          trust_3_desc: 'Vuelos nocturnos y eventos bienvenidos.',
+          trust_4_title: 'Confirmación Directa por WhatsApp',
+          trust_4_desc: 'Respuesta rápida del chofer asignado.',
+
+          routes_eyebrow: 'Rutas y Servicios',
+          routes_title: 'A donde <span class="accent">te llevamos</span>',
+          routes_lead: 'Toca cualquier tarjeta para abrir una cotización pre-llenada por WhatsApp para esa ruta exacta. Sin tarifas inventadas — solo una tarifa justa y transparente del equipo local.',
+          card1_tag: 'TQO',
+          card1_title: 'Aeropuerto Tulum (TQO) ↔ Tulum',
+          card1_desc: 'Recogidas privadas sin estrés desde el Aeropuerto Felipe Carrillo Puerto a La Veleta, Aldea Zama, Centro o la Zona Hotelera — con van limpia con A/C y ayuda con el equipaje.',
+          card2_tag: 'CUN',
+          card2_title: 'Aeropuerto Cancún (CUN) ↔ Tulum',
+          card2_desc: 'Traslados privados cómodos puerta a puerta con A/C entre el Aeropuerto Internacional de Cancún y tu hotel, villa o Airbnb en Tulum — sin shuttles compartidos ni paradas sorpresa.',
+          card3_tag: 'Ida y vuelta',
+          card3_title: 'Ida y Vuelta a Playa del Carmen y Riviera Maya',
+          card3_desc: 'Viajes privados flexibles a Playa del Carmen, cenotes o las ruinas de Tulum — con espera del chofer incluida mientras exploras, compras o comes. Sin taxis, sin regateos, sin prisas.',
+          card4_tag: 'Eventos 24/7',
+          card4_title: 'Zona Hotelera, Beach Clubs y Eventos Nocturnos',
+          card4_desc: 'Recogidas confiables y regresos flexibles para beach clubs, restaurantes y eventos nocturnos en Tulum — sin regatear afuera a las 2 AM, sin ruleta en la carretera de la selva.',
+          card_cta: 'Cotizar Tarifa Justa',
+
+          crew_label: 'Choferes verificados',
+          crew_title: 'Choferes Reales, <span class="italic-accent">Vans Reales</span>, Cero Juegos',
+          crew_eyebrow: 'El Equipo',
+          crew_body_title: 'Un equipo local verificado, <span class="accent">no un call center</span>',
+          crew_desc: 'Cada chofer va uniformado, con gafete, y se mantiene en comunicación por WhatsApp desde la recogida hasta la llegada. Vans privadas limpias, manejo cuidadoso y tarifas justas acordadas por adelantado — exactamente lo que las reseñas destacan.',
+          crew_trait_1: 'Gafetes uniformes y equipo verificado',
+          crew_trait_2: 'Vans impecables con A/C',
+          crew_trait_3: 'Actualizaciones por WhatsApp',
+          crew_trait_4: 'Precios justos y transparentes',
+          crew_cta: 'Escribir al Equipo por WhatsApp',
+
+          reviews_eyebrow: '4.9★ · 117 reseñas de Google',
+          reviews_title: 'Lo que dicen <span class="accent">los viajeros</span>',
+          rev1_tag: 'Tarifas más justas',
+          rev1_text: '"En un lugar donde los taxis suelen cobrar de más a los turistas, Transfer Tulum nos dio las tarifas más justas — el chofer Jorge fue puntual, amable y hizo todo fácil."',
+          rev2_tag: 'Día en Playa',
+          rev2_text: '"Moses fue súper atento — esperó varias horas durante nuestro viaje a Playa del Carmen y mantuvo excelente comunicación de inicio a fin."',
+          rev_source: 'Reseña verificada de Google',
+          rev_verify: 'Verificar en Google ↗',
+          reviews_all_cta: 'Leer las 117 reseñas en Google ↗',
+
+          steps_eyebrow: 'Flujo Simple en 3 Pasos',
+          steps_title: 'De WhatsApp a <span class="accent">tu puerta</span>',
+          step1_title: 'Toca WhatsApp',
+          step1_desc: 'Envía tu punto de recogida, destino y cantidad de personas. El equipo responde rápido — incluso a las 2 AM.',
+          step2_title: 'Recibe una Tarifa Justa Fija',
+          step2_desc: 'Una tarifa clara, acordada por adelantado, y vehículo confirmado antes de comprometerte. Sin taxímetros, sin sorpresas.',
+          step3_title: 'Viaja Sin Estrés 24/7',
+          step3_desc: 'Tu chofer llega a tiempo en una van limpia con A/C, ayuda con el equipaje y te lleva a salvo.',
+
+          footer_loc: 'La Veleta · Tulum · Quintana Roo',
+          footer_about: 'Tarifas justas acordadas por adelantado, vans privadas limpias con A/C y recogidas 24/7 en Tulum, aeropuertos TQO y CUN, Playa del Carmen y la Riviera Maya. Equipo local verificado — no un call center.',
+          footer_address: 'La Veleta, 77760 Tulum, Q.R., México',
+          footer_hours: 'Abierto 24/7 · Lunes a Domingo',
+          footer_cta: 'Escribir a Transfer Tulum por WhatsApp',
+          footer_rights_title: 'Tulum · Riviera Maya',
+          footer_rights_desc: 'Recogidas en aeropuertos TQO y CUN, viajes a Playa del Carmen, cenotes, ruinas de Tulum y regresos de beach clubs nocturnos. Tarifas justas verificadas por 117 reseñas en Google.',
+          footer_rights: 'Todos los derechos reservados.',
+          credit_prefix: 'Hecho con',
+          credit_by: 'por',
+
+          sticky_reviews: '117 reseñas de Google',
+          sticky_cta: 'Reservar por WhatsApp',
+
+          sheet_dest_eyebrow: 'Reserva · Paso 1',
+          sheet_date_eyebrow: 'Reserva · Opcional',
+          sheet_group_eyebrow: 'Reserva · Paso 2',
+          cal_clear: 'Limpiar',
+          cal_today: 'Hoy',
+          cal_note: 'Las fechas usan tu zona horaria local. Opcional — también puedes escribirle directo al equipo.',
+
+          wa_summary_header: '--- Traducción para Transfer Tulum ---'
+        }
+      };
+
+      function t(key) {
+        var pack = I18N[currentLang] || I18N.en;
+        return pack[key] !== undefined ? pack[key] : (I18N.en[key] || key);
+      }
+
+      function getDest(id) {
+        var all = DESTINATIONS.airport.concat(DESTINATIONS.local);
+        for (var i = 0; i < all.length; i++) { if (all[i].id === id) return all[i]; }
+        return null;
+      }
+
+      function getGroup(id) {
+        for (var i = 0; i < GROUPS.length; i++) { if (GROUPS[i].id === id) return GROUPS[i]; }
+        return GROUPS[0];
+      }
+
+      function formatDate(date, lang) {
+        var locale = lang === 'es' ? 'es-MX' : 'en-US';
+        try {
+          return date.toLocaleDateString(locale, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' });
+        } catch (e) {
+          return date.toISOString().slice(0, 10);
+        }
+      }
+
+      function buildBookingMessage() {
+        var dest = getDest(state.destination) || DESTINATIONS[state.mode][0];
+        var group = getGroup(state.group);
+        var flight = (state.flight || '').trim();
+        var modeEn = state.mode === 'airport' ? 'Airport transfer' : 'Tulum / Riviera Maya';
+        var modeEs = state.mode === 'airport' ? 'Traslado aeropuerto' : 'Tulum / Riviera Maya';
+        var dateEn = state.date ? formatDate(state.date, 'en') : 'To be confirmed';
+        var dateEs = state.date ? formatDate(state.date, 'es') : 'Por definir';
+
+        var esLines = ['Hola Transfer Tulum, quisiera cotizar una tarifa justa:'];
+        esLines.push('• Tipo: ' + modeEs);
+        esLines.push('• Destino: ' + dest.es);
+        esLines.push('• Grupo: ' + group.es);
+        esLines.push('• Fecha: ' + dateEs);
+        if (flight) esLines.push('• Vuelo: ' + flight);
+        var esBlock = esLines.join('\n');
+
+        if (currentLang === 'es') return esBlock;
+
+        var enLines = ['Hi Transfer Tulum, I\'d like a fair-rate quote:'];
+        enLines.push('• Type: ' + modeEn);
+        enLines.push('• Destination: ' + dest.en);
+        enLines.push('• Group: ' + group.en);
+        enLines.push('• Date: ' + dateEn);
+        if (flight) enLines.push('• Flight: ' + flight);
+        var enBlock = enLines.join('\n');
+
+        return enBlock + '\n\n' + t('wa_summary_header') + '\n' + esBlock;
+      }
+
+      function buildRouteMessage(key) {
+        var m = ROUTE_MESSAGES[key] || ROUTE_MESSAGES.general;
+        if (currentLang === 'es') return m.es;
+        return m.en + '\n\n' + t('wa_summary_header') + '\n' + m.es;
+      }
+
+      function refreshWhatsAppLinks() {
+        var links = document.querySelectorAll('[data-wa]');
+        for (var i = 0; i < links.length; i++) {
+          var el = links[i];
+          var key = el.getAttribute('data-wa');
+          var msg = key === 'booking' ? buildBookingMessage() : buildRouteMessage(key);
+          el.setAttribute('href', WA_BASE + '?text=' + encodeURIComponent(msg));
+        }
+      }
+
+      function applyI18N() {
+        var nodes = document.querySelectorAll('[data-i18n]');
+        for (var i = 0; i < nodes.length; i++) {
+          var el = nodes[i];
+          var key = el.getAttribute('data-i18n');
+          var val = t(key);
+          if (val !== undefined && val !== null) el.textContent = val;
+        }
+        var htmlNodes = document.querySelectorAll('[data-i18n-html]');
+        for (var j = 0; j < htmlNodes.length; j++) {
+          var h = htmlNodes[j];
+          var hKey = h.getAttribute('data-i18n-html');
+          var hVal = t(hKey);
+          if (hVal !== undefined && hVal !== null) h.innerHTML = hVal;
+        }
+        var phNodes = document.querySelectorAll('[data-i18n-placeholder]');
+        for (var k = 0; k < phNodes.length; k++) {
+          var p = phNodes[k];
+          var pKey = p.getAttribute('data-i18n-placeholder');
+          var pVal = t(pKey);
+          if (pVal !== undefined && pVal !== null) p.setAttribute('placeholder', pVal);
+        }
+      }
+
+      function updateToggle() {
+        var en = document.getElementById('lang-en');
+        var es = document.getElementById('lang-es');
+        if (en) {
+          en.classList.toggle('is-active', currentLang === 'en');
+          en.setAttribute('aria-pressed', currentLang === 'en' ? 'true' : 'false');
+        }
+        if (es) {
+          es.classList.toggle('is-active', currentLang === 'es');
+          es.setAttribute('aria-pressed', currentLang === 'es' ? 'true' : 'false');
+        }
+      }
+
+      function updateModeTabs() {
+        var tabs = document.querySelectorAll('.mode-tab');
+        for (var i = 0; i < tabs.length; i++) {
+          var tab = tabs[i];
+          var isActive = tab.getAttribute('data-mode') === state.mode;
+          tab.classList.toggle('is-active', isActive);
+          tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        }
+      }
+
+      function updateFlightField() {
+        var field = document.getElementById('field-flight');
+        if (field) {
+          field.classList.toggle('is-visible', state.mode === 'airport');
+        }
+      }
+
+      function updateBookingUI() {
+        var dest = getDest(state.destination) || DESTINATIONS[state.mode][0];
+        if (dest) {
+          var destBadge = document.getElementById('dest-badge');
+          var destText = document.getElementById('dest-text');
+          if (destBadge) destBadge.textContent = dest.code;
+          if (destText) destText.textContent = currentLang === 'es' ? dest.es : dest.en;
+        }
+
+        var dateText = document.getElementById('date-text');
+        if (dateText) {
+          if (state.date) {
+            dateText.textContent = formatDate(state.date, currentLang);
+            dateText.classList.remove('is-placeholder');
+          } else {
+            dateText.textContent = t('date_placeholder');
+            dateText.classList.add('is-placeholder');
+          }
+        }
+
+        var group = getGroup(state.group);
+        var groupBadge = document.getElementById('group-badge');
+        var groupText = document.getElementById('group-text');
+        if (groupBadge) groupBadge.textContent = group.badge;
+        if (groupText) {
+          var gLabel = currentLang === 'es' ? group.es : group.en;
+          var gMeta = currentLang === 'es' ? group.meta_es : group.meta_en;
+          groupText.textContent = gLabel + ' · ' + gMeta;
+        }
+      }
+
+      function renderDestinationOptions() {
+        var wrap = document.getElementById('dest-options');
+        if (!wrap) return;
+        var list = DESTINATIONS[state.mode];
+        var html = '';
+        for (var i = 0; i < list.length; i++) {
+          var d = list[i];
+          var label = currentLang === 'es' ? d.es : d.en;
+          var isSel = d.id === state.destination;
+          html += '<button type="button" class="sheet-option' + (isSel ? ' is-selected' : '') + '" onclick="TulumEngine.pickDestination(\'' + d.id + '\')" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '">' +
+            '<span class="opt-code">' + d.code + '</span>' +
+            '<span class="opt-label">' + label + '</span>' +
+            (isSel ? '<span class="opt-check">✓</span>' : '') +
+            '</button>';
+        }
+        wrap.innerHTML = html;
+      }
+
+      function renderGroupOptions() {
+        var wrap = document.getElementById('group-options');
+        if (!wrap) return;
+        var html = '';
+        for (var i = 0; i < GROUPS.length; i++) {
+          var g = GROUPS[i];
+          var label = currentLang === 'es' ? g.es : g.en;
+          var meta = currentLang === 'es' ? g.meta_es : g.meta_en;
+          var isSel = g.id === state.group;
+          html += '<button type="button" class="sheet-option' + (isSel ? ' is-selected' : '') + '" onclick="TulumEngine.pickGroup(\'' + g.id + '\')" role="option" aria-selected="' + (isSel ? 'true' : 'false') + '">' +
+            '<span class="opt-code">' + g.badge + '</span>' +
+            '<span class="opt-label">' + label + '<span class="opt-meta">' + meta + '</span></span>' +
+            (isSel ? '<span class="opt-check">✓</span>' : '') +
+            '</button>';
+        }
+        wrap.innerHTML = html;
+      }
+
+      function renderCalendar() {
+        var grid = document.getElementById('cal-grid');
+        var label = document.getElementById('cal-label');
+        if (!grid || !label) return;
+
+        var monthNames = currentLang === 'es'
+          ? ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre']
+          : ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+        label.textContent = monthNames[cal.viewMonth] + ' ' + cal.viewYear;
+
+        var dayLabels = currentLang === 'es' ? ['D','L','M','M','J','V','S'] : ['S','M','T','W','T','F','S'];
+        var today = new Date();
+        var todayY = today.getFullYear();
+        var todayM = today.getMonth();
+        var todayD = today.getDate();
+        var sel = state.date;
+
+        var firstWeekday = new Date(cal.viewYear, cal.viewMonth, 1).getDay();
+        var daysInMonth = new Date(cal.viewYear, cal.viewMonth + 1, 0).getDate();
+        var daysInPrev = new Date(cal.viewYear, cal.viewMonth, 0).getDate();
+
+        var html = '';
+        for (var i = 0; i < dayLabels.length; i++) {
+          html += '<div class="cal-dow" aria-hidden="true">' + dayLabels[i] + '</div>';
+        }
+        for (var p = firstWeekday - 1; p >= 0; p--) {
+          html += '<button type="button" class="cal-day is-out" disabled tabindex="-1">' + (daysInPrev - p) + '</button>';
+        }
+        for (var d = 1; d <= daysInMonth; d++) {
+          var isToday = (cal.viewYear === todayY && cal.viewMonth === todayM && d === todayD);
+          var isSelected = !!(sel && sel.getFullYear() === cal.viewYear && sel.getMonth() === cal.viewMonth && sel.getDate() === d);
+          var cls = 'cal-day';
+          if (isToday) cls += ' is-today';
+          if (isSelected) cls += ' is-selected';
+          html += '<button type="button" class="' + cls + '" data-day="' + d + '" onclick="TulumEngine.pickDay(' + cal.viewYear + ',' + cal.viewMonth + ',' + d + ')" aria-label="' + d + '">' + d + '</button>';
+        }
+        var totalCells = firstWeekday + daysInMonth;
+        var trailing = (7 - (totalCells % 7)) % 7;
+        for (var n = 1; n <= trailing; n++) {
+          html += '<button type="button" class="cal-day is-out" disabled tabindex="-1">' + n + '</button>';
+        }
+        grid.innerHTML = html;
+      }
+
+      function initCalendarView() {
+        var now = new Date();
+        cal.viewYear = now.getFullYear();
+        cal.viewMonth = now.getMonth();
+      }
+
+      function openSheet(id) {
+        closeAllSheets();
+        var sheet = document.getElementById(id);
+        var backdrop = document.getElementById('sm-overlay-backdrop');
+        if (!sheet || !backdrop) return;
+        if (id === 'sheet-dest') renderDestinationOptions();
+        if (id === 'sheet-group') renderGroupOptions();
+        if (id === 'sheet-date') renderCalendar();
+        backdrop.classList.add('is-open');
+        sheet.classList.add('is-open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeAllSheets() {
+        var sheets = document.querySelectorAll('.sm-portal-sheet.is-open');
+        for (var i = 0; i < sheets.length; i++) sheets[i].classList.remove('is-open');
+        var backdrop = document.getElementById('sm-overlay-backdrop');
+        if (backdrop) backdrop.classList.remove('is-open');
+        document.body.style.overflow = '';
+      }
+
+      function setMode(mode) {
+        if (mode !== 'airport' && mode !== 'local') return;
+        state.mode = mode;
+        state.destination = DESTINATIONS[mode][0].id;
+        updateModeTabs();
+        updateFlightField();
+        updateBookingUI();
+        refreshWhatsAppLinks();
+      }
+
+      function pickDestination(id) {
+        var dest = getDest(id);
+        if (!dest) return;
+        state.destination = id;
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function pickGroup(id) {
+        var g = getGroup(id);
+        if (!g) return;
+        state.group = id;
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function pickDay(y, m, d) {
+        state.date = new Date(y, m, d);
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function pickToday() {
+        var now = new Date();
+        state.date = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+        cal.viewYear = now.getFullYear();
+        cal.viewMonth = now.getMonth();
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function clearDate() {
+        state.date = null;
+        updateBookingUI();
+        refreshWhatsAppLinks();
+        closeAllSheets();
+      }
+
+      function prevMonth() {
+        cal.viewMonth--;
+        if (cal.viewMonth < 0) { cal.viewMonth = 11; cal.viewYear--; }
+        renderCalendar();
+      }
+
+      function nextMonth() {
+        cal.viewMonth++;
+        if (cal.viewMonth > 11) { cal.viewMonth = 0; cal.viewYear++; }
+        renderCalendar();
+      }
+
+      function setLanguage(lang, persist) {
+        if (lang !== 'en' && lang !== 'es') return;
+        currentLang = lang;
+        if (persist) {
+          try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+        }
+        document.documentElement.lang = lang;
+        document.documentElement.setAttribute('data-lang', lang);
+        applyI18N();
+        updateToggle();
+        updateModeTabs();
+        updateFlightField();
+        updateBookingUI();
+        renderCalendar();
+        refreshWhatsAppLinks();
+      }
+
+      function detectLanguage() {
+        var stored = null;
+        try { stored = localStorage.getItem(LANG_KEY); } catch (e) {}
+        if (stored === 'en' || stored === 'es') return stored;
+        var nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+        if (nav.indexOf('es') === 0) return 'es';
+        return 'en';
+      }
+
+      function initMediaGuard() {
+        var nodes = document.querySelectorAll('img, .media-guard');
+        for (var i = 0; i < nodes.length; i++) {
+          (function (el) {
+            el.addEventListener('contextmenu', function (e) { e.preventDefault(); });
+            el.addEventListener('dragstart', function (e) { e.preventDefault(); });
+            el.addEventListener('selectstart', function (e) { e.preventDefault(); });
+          })(nodes[i]);
+        }
+      }
+
+      function initReveal() {
+        var els = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window)) {
+          for (var i = 0; i < els.length; i++) els[i].classList.add('is-visible');
+          return;
+        }
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        for (var j = 0; j < els.length; j++) io.observe(els[j]);
+      }
+
+      function initFlightInput() {
+        var input = document.getElementById('flight-input');
+        if (!input) return;
+        input.addEventListener('input', function () {
+          state.flight = input.value.trim();
+          refreshWhatsAppLinks();
+        });
+      }
+
+      function initEvents() {
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeAllSheets();
+        });
+        var yearEl = document.getElementById('year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+      }
+
+      function init() {
+        initCalendarView();
+        initMediaGuard();
+        initReveal();
+        initEvents();
+        initFlightInput();
+        setLanguage(detectLanguage(), false);
+        updateFlightField();
+        updateBookingUI();
+        renderCalendar();
+        refreshWhatsAppLinks();
+        try {
+          console.log(
+            '%c STUDIO MOGLI %c Engineered for TRANSFER TULUM — https://studiomogli.com ',
+            'background:#0E1211;color:#D4A359;font-weight:700;padding:4px 8px;border-radius:4px 0 0 4px;',
+            'background:#171D1B;color:#F3ECE1;padding:4px 8px;border:1px solid #2A3330;border-radius:0 4px 4px 0;'
+          );
+        } catch (e) {}
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+
+      return {
+        setLanguage: setLanguage,
+        setMode: setMode,
+        openSheet: openSheet,
+        closeAllSheets: closeAllSheets,
+        pickDestination: pickDestination,
+        pickGroup: pickGroup,
+        pickDay: pickDay,
+        pickToday: pickToday,
+        clearDate: clearDate,
+        prevMonth: prevMonth,
+        nextMonth: nextMonth
+      };
+    })();
+  </script>
+</body>
+</html>
