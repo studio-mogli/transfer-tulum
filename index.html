@@ -1760,6 +1760,191 @@
       .reveal { opacity: 1; transform: none; transition: none; }
       .live-dot { animation: none; }
     }
+    /* ============================================================
+   MOBILE OVERFLOW FIX — Studio Mogli
+   Paste right before </style>. No HTML/JS changes needed.
+   ============================================================ */
+
+/* 1. Root safety net */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+/* 2. Replace 1fr with minmax(0,1fr) — stops grid blowout */
+.hero-grid,
+.routes-grid,
+.reviews-grid,
+.steps-grid,
+.trust-strip,
+.crew-split,
+.footer-top {
+  grid-template-columns: minmax(0, 1fr);
+}
+.mode-tabs,
+.crew-traits,
+.cal-actions {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cal-grid {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+@media (max-width: 400px) {
+  .crew-traits { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 720px) {
+  .routes-grid,
+  .reviews-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 760px) {
+  .steps-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 820px) {
+  .trust-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .crew-split  { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
+  .footer-top  { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+}
+@media (min-width: 1024px) {
+  .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+}
+
+/* 3. Let grid/flex children shrink below min-content */
+.hero-grid > *,
+.hero-stack > *,
+.hero-copy > *,
+.booking-card,
+.booking-inner > *,
+.booking-head > *,
+.mode-tabs > *,
+.booking-inner form,
+.booking-inner form > *,
+.field > *,
+.trigger,
+.trigger > *,
+.trigger-text,
+.fair-strip > *,
+.fair-strip-item,
+.routes-grid > *,
+.route-card > *,
+.route-media,
+.route-body > *,
+.route-board > *,
+.trust-strip > *,
+.trust-cell > *,
+.trust-label,
+.trust-label strong,
+.trust-label small,
+.crew-split > *,
+.crew-body > *,
+.crew-traits > *,
+.crew-trait > *,
+.crew-names > *,
+.reviews-grid > *,
+.review-card,
+.steps-grid > *,
+.step-card > *,
+.footer-top > *,
+.footer-info > *,
+.footer-info-row > *,
+.footer-cta > *,
+.sheet-head > *,
+.sheet-options > *,
+.sheet-option > *,
+.opt-label,
+.cal-actions > *,
+.sticky-inner > *,
+.mode-tab,
+.btn-wa,
+.btn-wa-sm,
+.sticky-wa,
+.review-verify {
+  min-width: 0;
+}
+
+/* 4. Buttons wrap their text instead of forcing the parent wider */
+button,
+.mode-tab,
+.cal-action,
+.cal-nav,
+.sheet-close,
+.sheet-option,
+.trigger,
+.btn-wa,
+.btn-wa-sm,
+.sticky-wa,
+.review-verify {
+  white-space: normal;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+/* Keep trigger text truncated cleanly (overrides the rule above) */
+.trigger-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 5. Pills and strips wrap instead of overflowing */
+.authority-pill,
+.booking-top,
+.route-board,
+.fair-strip,
+.crew-names,
+.hero-perks,
+.van-caption {
+  flex-wrap: wrap;
+  max-width: 100%;
+  row-gap: 4px;
+}
+
+/* 6. Long words wrap rather than push layout */
+.hero-h1,
+.h-section,
+.booking-title,
+.route-title,
+.crew-body .h-section,
+.review-quote,
+.step-title,
+.sheet-title,
+.lead,
+.hero-sub,
+.route-desc,
+.step-desc,
+.footer-about,
+.footer-rights,
+.footer-rights strong,
+.trust-label strong,
+.trust-label small,
+.footer-info-row span,
+.footer-info-row a,
+.opt-label,
+.review-name,
+.crew-trait span {
+  overflow-wrap: break-word;
+  word-break: break-word;
+  hyphens: auto;
+}
+
+/* 7. Inputs never overflow their container */
+.flight-input,
+input[type="text"],
+input[type="tel"],
+input[type="email"] {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+/* 8. Media is always responsive */
+img, svg, video, iframe, canvas,
+.route-media,
+.van-frame,
+.crew-media {
+  max-width: 100%;
+}
   </style>
 </head>
 
